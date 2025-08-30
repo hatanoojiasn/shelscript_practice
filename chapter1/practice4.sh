@@ -1,0 +1,1 @@
+cp myproject/src/app.py myproject/dist/app-release.py
